@@ -1,14 +1,18 @@
-import './Button.css'
+import './Button.css';
 
-function Button({titulo,mensagem}) {
+function Button({ titulo, mensagem, desabilitado }) {
 
-    function btnClicar(msg){
-        alert(msg);
+    function btnClicar(mensagem) {
+        alert(mensagem)
     }
-
-    return(
-        <button onClick={() => btnClicar(mensagem)} className='botao'>{titulo}</button>
+    return (
+        <button 
+            className={`botao ${desabilitado ? 'botao-desabilitado' : ''}`}
+            disabled={desabilitado}
+            onClick={() => btnClicar(mensagem)}
+        >
+            {titulo} -{desabilitado} - {typeof desabilitado}
+        </button>
     )
 }
-
-export default Button
+export default Button;

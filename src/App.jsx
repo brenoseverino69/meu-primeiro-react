@@ -35,9 +35,9 @@ function App() {
           Contatos</h3>
         <p>{contatos.map((contato) => (<p>{contato.nome} - {contato.idade} anos</p>))}</p>
       </div>
-      <Button titulo="Entrar" mensagem="Você entrou!" />
-      <Button titulo="Sair" mensagem="Você saiu!" />
-      <Button titulo="Limpar" mensagem="Dados limpos!" />
+      <Button titulo="Entrar" mensagem="Você entrou!" desabilitado={true} />
+      <Button titulo="Sair" mensagem="Você saiu!" desabilitado />
+      <Button titulo="Limpar" mensagem="Dados limpos!"  />
       <div className="cards">
         <Card titulo="Titulo 1" descricao="Descrição 1" />
         <Card titulo="Titulo 2" descricao="Descrição 2" />
